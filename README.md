@@ -1,69 +1,92 @@
-# Hi, I'm Meet Gangani 👋
+<a href="https://meet-gangani-dev.vercel.app">
+  <img src="https://meet-gangani-dev.vercel.app/opengraph-image" alt="Meet Gangani, Full-Stack & AI Engineer" width="100%">
+</a>
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Building_the_Web-Since_2023-FF6B6B?style=for-the-badge&logo=webcomponents.org&logoColor=white" alt="Coding Journey" />
-  <img src="https://img.shields.io/badge/Open_Source-Enthusiast-47A248?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
-  <img src="https://komarev.com/ghpvc/?username=MeetGangani&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-</div>
+<h1 align="center">Hi, I'm Meet 👋</h1>
 
-## 💫 About Me
-I'm a passionate developer from Surat, currently pursuing a B.Tech in Computer Engineering. I love building web applications and exploring new technologies.
+<p align="center">
+  <b>Full-Stack & AI Engineer · Technical Lead</b><br>
+  I build TypeScript, React and NestJS products and production LLM/RAG features on Azure.
+</p>
 
-## 🚀 Featured Projects
-Based on my GitHub repositories, here are a few projects I’m excited about:
+<p align="center">
+  <a href="https://meet-gangani-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-meet--gangani--dev.vercel.app-22d3ee?style=for-the-badge&labelColor=0a0e13" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/meetgangani56/"><img src="https://img.shields.io/badge/LinkedIn-meetgangani56-22d3ee?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e13" alt="LinkedIn"></a>
+  <a href="mailto:meetgangani56@gmail.com"><img src="https://img.shields.io/badge/Email-meetgangani56@gmail.com-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0e13" alt="Email"></a>
+</p>
 
-- **[NexusEdu](https://nexusedu-jade.vercel.app/)**  
-  NexusEdu is a secure online examination platform designed to uphold academic integrity. It offers real-time monitoring and automated evaluation to ensure a fair testing environment. The platform leverages advanced technologies to prevent cheating and streamline the assessment process. 
-- **[Craftelio](https://github.com/MeetGangani/Craftelio)**  
-  Craftelio is a comprehensive e-commerce website that provides users with a seamless online shopping experience. It features a wide range of products and integrates a secure payment gateway, ensuring safe and efficient transactions. The platform is built with user-friendly navigation and responsive design to cater to diverse customer needs.  
-- **[Hospital Appointment System](https://github.com/MeetGangani/Clinic_Appointment_System)**  
-  This system is designed to streamline the process of booking medical appointments. Patients can easily schedule, reschedule, or cancel appointments online, reducing wait times and improving overall efficiency. The platform ensures data privacy and offers a user-friendly interface for both patients and healthcare providers.
+```ts
+const meet = {
+  role: "Software Development Engineer I · Technical Lead",
+  location: "Surat, Gujarat, India",
+  focus: ["Full-stack products", "LLM / RAG pipelines", "Developer tooling"],
+  path: "Intern → full-time SDE I → leading a team of 5 developers",
+  status: "Open to full-time roles",
+};
+```
 
+## ⚡ Impact
 
+| | |
+|:--|:--|
+| **236K** documents migrated | Built a TypeScript tenant export/import tool that avoids about EUR 3,000 in re-ingestion costs, then moved 236,544 documents and 1.36M vector chunks across Azure Kubernetes Service clusters. |
+| **73%** fewer LLM calls | Hardened reversible PII pseudonymization (Presidio, spaCy) for names, emails and phone numbers in English and German. |
+| **99%** fewer image tokens | Restored reliable SharePoint ingestion and cut image token usage from 4.6M to 92 per 4 MB image. |
+| **4** Teams bots | Deployed Microsoft Teams bots (Bot Framework SDK, NestJS, Adaptive Cards) across 2 client tenants. |
+| **5** developers led | Technical lead for an enterprise search team: code reviews, merges and connector planning for 7 data sources. |
 
-## 💻 Tech Stack
+## 🛠 Stack
 
-### 📚 Languages
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-	![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
- ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
- ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
- ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
- 	![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-### 🧰 Frameworks & Libraries 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-	![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
- ![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white)
- ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
- ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
- ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Webpack](https://img.shields.io/badge/Module_Federation-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
 
-### 🗄️ Databases & Tools
+**Backend**<br>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+**AI / LLM**<br>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0a0e13?style=flat-square)
+![Langfuse](https://img.shields.io/badge/Langfuse-0a0e13?style=flat-square)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
 
-## 📊 GitHub Stats
+**Data & Cloud**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<div align="center">
-  
-![](https://github-readme-stats.vercel.app/api?username=MeetGangani&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)
-![](https://github-readme-streak-stats.herokuapp.com/?user=MeetGangani&theme=transparent&hide_border=false)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MeetGangani&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🚀 Featured projects
 
-</div>
+| Project | What it is | Built with |
+|:--|:--|:--|
+| [**NexusEdu**](https://meet-gangani-dev.vercel.app/projects/nexusedu) | Secure online exams for 5 user roles: AES-256 encrypted papers on IPFS, approval workflows, auto-grading and 5-strike tab-switch proctoring. **30+ students** took exams on it. | React, Redux Toolkit, Node.js, MongoDB, IPFS |
+| [**Study Wise**](https://meet-gangani-dev.vercel.app/projects/study-wise) | An all-in-one study space replacing 4 tools: chat, file sharing, video calls and live whiteboards, plus Gemini AI study help and session summaries. | React, TypeScript, Socket.IO, Liveblocks, Prisma |
+| [**VoltRide**](https://meet-gangani-dev.vercel.app/projects/voltride) | EV rentals with nearest-station search, station-approved bookings and a live geofence. **3rd of 50 teams** at PDEU Breach 2025. | React, Node.js, MongoDB, Leaflet, Turf.js |
 
-## 🏆 GitHub Trophies
+➡️ Explore everything as an interactive career map on my **[portfolio](https://meet-gangani-dev.vercel.app)**, and ask its AI assistant anything about my work.
 
-<div align="center">
-  
-![](https://github-profile-trophy.vercel.app/?username=MeetGangani&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
+## 🎓 Education
 
-</div>
+**B.Tech in Computer Engineering**, Charotar University of Science and Technology (CHARUSAT) · 2022 to 2026 · CGPA 9.33/10
 
-## 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meet-gangani-166750254/)
-[![Gmail](https://img.shields.io/badge/Gmail-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meetgangani56@gmail.com)
+---
+
+<p align="center"><sub>Open to full-time roles in full-stack and AI engineering. The fastest way to reach me is <a href="mailto:meetgangani56@gmail.com">email</a>.</sub></p>
